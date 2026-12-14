@@ -555,7 +555,7 @@ dialog.fallback-open{display:block;position:fixed;top:50%;left:50%;-webkit-trans
 .quote{position:relative;margin:0;width:clamp(290px,30vw,420px);flex-shrink:0;border:1px solid var(--line);background:linear-gradient(160deg,#0f0f0f,#060606);padding:30px 28px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:22px;transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .5s}
 .quote:hover{transform:translateY(-8px) rotate(-.6deg);border-color:var(--line-2);box-shadow:0 30px 60px -30px rgba(0,0,0,.95)}
 .qmark{position:absolute;top:-6px;right:20px;font-size:6rem;line-height:1;font-weight:500;color:#1c1c1c;transition:color .5s,transform .6s cubic-bezier(.2,.7,.2,1)}
-.quote:hover .qmark{color:#E50914;transform:translateY(6px) scale(1.08)}
+.quote:hover .qmark{color:#3a3a3a;transform:translateY(6px) scale(1.08)}
 .quote blockquote{position:relative;margin:0;font-size:1.08rem;line-height:1.55;color:var(--white);font-weight:300}
 .quote figcaption{display:flex;flex-direction:column;gap:2px;font-size:.9rem;border-top:1px solid var(--line);padding-top:14px}
 .quote figcaption span{color:var(--grey)}
@@ -595,55 +595,40 @@ dialog.fallback-open{display:block;position:fixed;top:50%;left:50%;-webkit-trans
 .btn{transition:color .35s,transform .4s cubic-bezier(.2,.7,.2,1)}
 .btn.mag{transform:translate(var(--mx,0),var(--my,0))}
 
-/* ================= EGG red accents ================= */
-::selection{background:var(--red);color:#fff}
-/* a red full stop on headings */
-.section-head h2::after,.story h2::after,.page-hero h1::after,.foot-cta::after,.tax-band h2::after,.hero h1::after{content:".";color:var(--red)}
-.page-hero .kicker{color:var(--red-ink)}
-/* menu */
-.nav .top::after,.dd-btn::after{background:var(--red)}
-.progress{background:var(--red);height:2px}
-.dd-inner a::before{background:var(--red);width:6px;height:6px}
-.dd-inner a:hover .t{color:#fff}
-.chip[aria-pressed="true"]{border-bottom-color:var(--red)}
-/* links and buttons */
-.legal a,.article a,.lede a,.note a,.loc a,.contact-grid a:not(.btn),.facts-list a,.why a{text-decoration-color:var(--red)}
-a:hover{text-decoration-color:var(--red)}
+/* ================= EGG red: kept for the few places that matter =================
+   1. the logo (its own colour)          2. the full stop on the home page headline
+   3. the underline on the page you're on 4. play buttons and the "Play" bubble
+   5. main buttons on hover              6. the footer email address
+   7. warnings and errors (test page, form errors)
+   Everything else is white and grey. Add red sparingly. */
+.hero h1::after{content:".";color:var(--red)}
+/* menu: hover is white, the current page is red */
+.nav .top::after,.dd-btn::after{background:var(--white)}
+.nav .top[aria-current="page"]::after,.dd.is-current .dd-btn::after{background:var(--red)}
+.progress{background:var(--white);opacity:.6}
+.dd-inner a::before{background:var(--white);width:5px;height:5px}
+.dd-inner a[aria-current="page"]::before{background:var(--red)}
+/* links: quiet grey underline, white on hover */
+.legal a,.article a,.lede a,.note a,.loc a,.contact-grid a:not(.btn),.facts-list a,.why a{text-decoration-color:var(--grey)}
+a:hover{text-decoration-color:var(--white)}
+/* main buttons fill red on hover */
 .btn-solid::before{background:var(--red)}
 .btn-solid:hover{border-color:var(--red)}
-/* numbers and small details */
-.facts strong .plus,.facts strong:last-child{color:inherit}
-.facts .plus{color:var(--red)}
-.facts div{position:relative}
-.facts div::before{content:"";position:absolute;top:-1px;left:0;width:36px;height:2px;background:var(--red)}
-.facts div + div::before{left:24px}
-@media (max-width:860px){.facts div + div::before{left:0}}
-.routes .rate small{color:var(--red-ink)}
-.trio > div{position:relative}
-.trio > div::before{content:"";position:absolute;top:-1px;left:0;width:36px;height:2px;background:var(--red)}
-.trio > div + div::before{left:32px}
-@media (max-width:860px){.trio > div + div::before{left:0}}
-.svc .list{border-top-color:var(--red)}
-.why div{border-top-color:var(--line);position:relative}
-.why div::before{content:"";position:absolute;top:-1px;left:0;width:28px;height:2px;background:var(--red)}
-.legal h2{position:relative}
-.legal h2::before{content:"";position:absolute;top:-1px;left:0;width:36px;height:2px;background:var(--red)}
-.post time,.article time{color:var(--red-ink)}
-.person .role,.founder .role{color:var(--grey)}
-.founder .role::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:.05em}
-/* quotes and video bits */
-.qmark{color:rgba(227,20,28,.35)}
-.quote:hover .qmark{color:var(--red)}
-.quote figcaption{border-top-color:var(--line)}
+/* play actions */
 .play-cursor{background:var(--red);color:#fff}
 .card .thumb:hover .pip,.reel:hover .pip{background:var(--red);border-color:var(--red);color:#fff}
-.client:hover .cname{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:8px}
-.switch:checked{background:var(--red);border-color:var(--red)}
-.switch:checked::after{background:#fff}
-.foot-legal{border-top-color:var(--line)}
+/* small details stay neutral */
+.facts .plus{color:inherit}
+.routes .rate small{color:var(--soft)}
+.svc .list{border-top-color:var(--white)}
+.post time,.article time{color:var(--grey)}
+.qmark{color:#1c1c1c}
+.quote:hover .qmark{color:#3a3a3a}
+.client:hover svg{color:var(--white)}
+.switch:checked{background:var(--white);border-color:var(--white)}
+.switch:checked::after{background:var(--black)}
 .site-footer .big-link{text-decoration-color:var(--red)}
-.motion .split::after{opacity:0;transition:opacity .6s ease .55s}
-.motion .split.in::after,.motion .in .split::after{opacity:1}
+.motion .hero h1::after{opacity:1}
 
 /* ================= Contact form test page ================= */
 .test-banner{background:var(--red);color:#fff;padding:12px 0;font-size:.95rem}

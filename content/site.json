@@ -764,8 +764,7 @@
   "clients": [
     {
       "name": "Netflix",
-      "logo": "netflix",
-      "hover": "#E50914"
+      "logo": "netflix"
     },
     {
       "name": "Amazon"
