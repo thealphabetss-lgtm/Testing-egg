@@ -1,5 +1,7 @@
 # EGG Post Production & VFX: website
 
+**Display site (GitHub Pages):** https://tridneu.github.io/Siteegg/ (updates automatically on every push to `main`).
+
 **Going live and editing with Gemini:** see [DEPLOY.md](DEPLOY.md). Rules for AI editors: [AGENTS.md](AGENTS.md) (Jules and other agents) and [GEMINI.md](GEMINI.md) (Gemini CLI).
 
 Display copy on GitHub Pages: `.github/workflows/pages.yml` builds `python3 build.py --plain --display --base=/<repo>/` on every push to `main`.
