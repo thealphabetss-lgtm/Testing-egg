@@ -1,0 +1,14 @@
+// Cloudflare deployment settings for the EGG website.
+// Cloudflare runs `python3 build.py --plain`, which writes the finished site into ./dist,
+// then `npx wrangler deploy` publishes ./dist as static files. There is no server code.
+{
+  "name": "egg-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // serve /stream/ from dist/stream/index.html, and redirect /stream to /stream/
+    "html_handling": "auto-trailing-slash",
+    // unknown addresses show dist/404.html with a 404 status
+    "not_found_handling": "404-page"
+  }
+}

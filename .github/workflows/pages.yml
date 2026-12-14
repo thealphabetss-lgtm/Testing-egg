@@ -1,0 +1,46 @@
+# Builds the site and publishes a display copy on GitHub Pages
+# (https://<account>.github.io/<repository>/) every time main changes.
+# The live site on egg.ie is published separately by Cloudflare (see DEPLOY.md).
+name: Publish display site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+
+      - name: Build the site
+        # --display: hidden from search engines, forwarding pages for old addresses
+        # --base: the site lives under /<repository>/ on GitHub Pages
+        run: python3 build.py --plain --display --base="/${{ github.event.repository.name }}/"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v5

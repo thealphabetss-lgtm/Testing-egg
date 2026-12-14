@@ -1,0 +1,857 @@
+{
+  "site": {
+    "name": "EGG Post Production & VFX",
+    "short": "EGG",
+    "url": "https://egg.ie",
+    "description": "Picture, sound and VFX for film and television, under one roof in Dublin since 2004.",
+    "og_image": "https://images.squarespace-cdn.com/content/v1/6841cb58327ce72449e576a3/93074757-48d9-49f5-bde3-faa41e14ce28/HQ3A0933.jpg?format=1500w",
+    "hero_image": "https://images.squarespace-cdn.com/content/v1/6841cb58327ce72449e576a3/93074757-48d9-49f5-bde3-faa41e14ce28/HQ3A0933.jpg?format=1500w",
+    "clients": "Netflix, Amazon, Apple, Sony, Disney+, Warner Bros and the BBC",
+    "logo": "https://images.squarespace-cdn.com/content/v1/6841cb58327ce72449e576a3/8be6aad5-4ecc-47a0-b959-d8146a5290e6/3DEgg9FrontOnAllLowerCaseSubtle3D.png"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "path": ""
+    },
+    {
+      "label": "Services",
+      "children": [
+        {
+          "label": "Picture",
+          "path": "picture",
+          "desc": "Offline, grading, online and delivery"
+        },
+        {
+          "label": "Sound",
+          "path": "sound",
+          "desc": "ADR, Foley, editorial and Atmos mixing"
+        },
+        {
+          "label": "VFX",
+          "path": "vfx",
+          "desc": "CG, compositing and VFX supervision"
+        }
+      ]
+    },
+    {
+      "label": "Work",
+      "children": [
+        {
+          "label": "Our Work",
+          "path": "ourwork",
+          "desc": "Films and series we've finished"
+        },
+        {
+          "label": "Stream",
+          "path": "stream",
+          "desc": "Showreels and every trailer in one place"
+        }
+      ]
+    },
+    {
+      "label": "Studio",
+      "children": [
+        {
+          "label": "Team",
+          "path": "team",
+          "desc": "The people behind the work"
+        },
+        {
+          "label": "Latest",
+          "path": "latest",
+          "desc": "Awards, premieres and producer guides"
+        },
+        {
+          "label": "Tax Incentives",
+          "path": "tax-incentives",
+          "desc": "Section 481: up to 40% back"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "path": "contact"
+    }
+  ],
+  "contact": {
+    "phone": "+353 1 634 5440",
+    "phone_href": "+35316345440",
+    "email": "info@egg.ie",
+    "locations": [
+      {
+        "name": "EGG Post Production",
+        "lines": [
+          "35 Fitzwilliam Street Upper",
+          "Dublin 2",
+          "D02 FW67"
+        ],
+        "map": "35 Fitzwilliam Street Upper, Dublin 2, D02 FW67, Ireland"
+      },
+      {
+        "name": "EGG VFX",
+        "lines": [
+          "57/58 George's Street Lower",
+          "Dún Laoghaire",
+          "A96 C5D3"
+        ],
+        "map": "57 George's Street Lower, Dun Laoghaire, A96 C5D3, Ireland"
+      }
+    ],
+    "social": [
+      {
+        "label": "Instagram (EGG Post)",
+        "url": "https://www.instagram.com/eggpostproduction/"
+      },
+      {
+        "label": "Instagram (EGG VFX)",
+        "url": "https://www.instagram.com/eggvfx/"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://ie.linkedin.com/company/egg-post-production"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/eggpost"
+      }
+    ]
+  },
+  "reels": [
+    {
+      "id": "studio",
+      "title": "Drama and features showreel 2025",
+      "host": "egg",
+      "video": "68c4356ecad5a",
+      "poster": "https://images.squarespace-cdn.com/content/v1/6841cb58327ce72449e576a3/93074757-48d9-49f5-bde3-faa41e14ce28/HQ3A0933.jpg?format=1500w",
+      "about": "Picture, sound and VFX from recent EGG drama and feature work."
+    },
+    {
+      "id": "grade",
+      "title": "Grade showreel 2025",
+      "host": "egg",
+      "video": "68c843e3d978a",
+      "poster": "https://images.squarespace-cdn.com/content/v1/6841cb58327ce72449e576a3/5928146d-acbe-42c7-ba02-c430f79f0a34/LiesWeTellGradeReelGrab.png?format=1500w",
+      "about": "Colour work from the grading suite, led by Nik Panteris."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "bad-sisters",
+      "title": "Bad Sisters",
+      "year": "2022–",
+      "company": "Merman Productions",
+      "type": "Series",
+      "yt": "IZUrhfCl0Xc",
+      "img": "c3ac81ee-f230-4dcc-9dca-c6e2e0e92449/badsisters.jpg",
+      "about": "Sisters bound together by their parents' deaths vow to protect one another."
+    },
+    {
+      "slug": "the-apprentice",
+      "title": "The Apprentice",
+      "year": "2024",
+      "company": "Tailored Films",
+      "type": "Film",
+      "yt": "bvPRxy9kmSg",
+      "img": "ef57da08-bd49-4d6c-9f35-a0629f60e518/the+apprentice.jpg",
+      "about": "A young real-estate heir in 1970s and 80s New York falls under the wing of a notorious lawyer."
+    },
+    {
+      "slug": "doctor-who",
+      "title": "Doctor Who",
+      "year": "",
+      "company": "BBC",
+      "type": "Series",
+      "yt": "IN7nAyeeN5Q",
+      "img": "3caf3ffd-909a-4c4d-b0ea-8b12475dba83/doctor.jpg",
+      "about": "The Doctor and companions travel through time and space."
+    },
+    {
+      "slug": "good-omens",
+      "title": "Good Omens",
+      "year": "2019–2025",
+      "company": "Amazon",
+      "type": "Series",
+      "yt": "9GljnUA6Ll0",
+      "img": "af632333-2175-4771-bbe6-fa6097181bd8/good+omens.jpg",
+      "about": "A fussy angel and a loose-living demon team up to stop Armageddon."
+    },
+    {
+      "slug": "the-woman-king",
+      "title": "The Woman King",
+      "year": "2022",
+      "company": "TriStar Pictures",
+      "type": "Film",
+      "yt": "3RDaPV_rJ1Y",
+      "img": "9f3389af-e39d-4548-961b-7b4c9efe069a/twk.jpg",
+      "about": "A historical epic inspired by true events in the Kingdom of Dahomey."
+    },
+    {
+      "slug": "hallow-road",
+      "title": "Hallow Road",
+      "year": "2025",
+      "company": "XYZ Films, LNDN. Two and Two Pictures",
+      "type": "Film",
+      "yt": "1kM9ocex0Gc",
+      "img": "dc43b18b-92e0-42ef-939f-ec8afa07a1bf/hallow+2.jpg",
+      "about": "Parents race against time after their daughter causes a fatal accident."
+    },
+    {
+      "slug": "father-mother-sister-brother",
+      "title": "Father, Mother, Sister, Brother",
+      "year": "2025",
+      "company": "CG Cinema",
+      "type": "Film",
+      "yt": "saHXp0suChg",
+      "img": "9fb3928f-a857-4b51-b864-352f7fa17c0e/FATHER.jpg",
+      "about": "Estranged siblings reunite and face their strained family relationships."
+    },
+    {
+      "slug": "how-to-divorce-during-the-war",
+      "title": "How to Divorce During the War",
+      "year": "2026",
+      "company": "Feline Films",
+      "type": "Film",
+      "yt": "36eO2GEf0Qs",
+      "img": "265625b3-48fd-426f-ab63-cd060106e989/ddw+2.jpg",
+      "about": "A Vilnius couple tries to separate as Russia invades Ukraine."
+    },
+    {
+      "slug": "irish-blood",
+      "title": "Irish Blood",
+      "year": "2025–",
+      "company": "Shaftsbury Films, AMC Studios, Deadpan Pictures",
+      "type": "Series",
+      "yt": "2XYB7HVFNC4",
+      "img": "8aec27f2-1130-4893-adc7-c6551730e893/irish+blood.jpg",
+      "about": "A divorce lawyer travels to Ireland to find her estranged father and uncovers family secrets."
+    },
+    {
+      "slug": "harry-wild",
+      "title": "Harry Wild",
+      "year": "2022–",
+      "company": "Metropolitan",
+      "type": "Series",
+      "yt": "7E5YDr2vUkE",
+      "img": "7480ded4-fa87-4bef-ab8e-5fa390075ed8/HARRY.jpg",
+      "about": "A retired professor turns amateur detective, much to her detective son's frustration."
+    },
+    {
+      "slug": "the-gone",
+      "title": "The Gone",
+      "year": "2022–",
+      "company": "Keeper Pictures",
+      "type": "Series",
+      "yt": "b3_5L9YUkeE",
+      "img": "9e3b5a88-f1b5-4a7e-9889-399f183d9b90/RED0399_TheGone_KeyArt_Web_RGB_1080p_Title%2BTag_AW.jpg",
+      "about": "An Irish detective and a New Zealand cop search for a couple who vanished."
+    },
+    {
+      "slug": "borderline",
+      "title": "Borderline",
+      "year": "2024",
+      "company": "Lionsgate",
+      "type": "Series",
+      "yt": "1Jw_f_tMTAo",
+      "img": "bc5862b9-5279-4536-b453-c25396d384a1/borderline.jpg",
+      "about": "Two mismatched detectives are forced to work a serious crime together."
+    },
+    {
+      "slug": "a-kind-of-spark",
+      "title": "A Kind of Spark",
+      "year": "2024",
+      "company": "9 Story",
+      "type": "Series",
+      "yt": "1-zTNFdac8Y",
+      "img": "6d78f617-ca3e-4439-a454-e0bd8838f2f5/AKOS_S2_Landscape.jpg",
+      "about": "An autistic girl campaigns for a memorial to women tried for witchcraft in her village."
+    },
+    {
+      "slug": "the-inventor",
+      "title": "The Inventor",
+      "year": "2023",
+      "company": "Curiosity",
+      "type": "Film",
+      "animation": true,
+      "yt": "7k95b1s6XoE",
+      "img": "5a6f6797-5e48-4b50-9fb8-28017400be00/the+inventor.jpg",
+      "about": "Leonardo da Vinci explores the meaning of life, helped by a French princess."
+    },
+    {
+      "slug": "lies-we-tell",
+      "title": "Lies We Tell",
+      "year": "2023",
+      "company": "Blue Ink Films",
+      "type": "Film",
+      "yt": "bhZecWvWTXA",
+      "img": "e37de847-d88b-42a1-b9cb-663d718d0012/lies.jpg",
+      "about": "An orphaned heiress has to face her family's dark legacy."
+    },
+    {
+      "slug": "nova-jones",
+      "title": "Nova Jones",
+      "year": "2021",
+      "company": "Jam Media",
+      "type": "Series",
+      "animation": true,
+      "yt": "xheZHufI-J0",
+      "img": "1efd2eeb-e097-4482-a5a6-a5a3dca2cb1e/nova.jpg",
+      "about": "A pop superstar tours the cosmos, managed by her younger sister."
+    },
+    {
+      "slug": "shes-missing",
+      "title": "She's Missing",
+      "year": "2019",
+      "company": "Ripple World Pictures",
+      "type": "Film",
+      "yt": "qDlYK4jRi1k",
+      "img": "c04123a0-4d8b-45ab-abc2-a8ecb19e6d9e/she%27s+missing.jpg",
+      "about": "A woman searches the desert for her missing best friend."
+    },
+    {
+      "slug": "faithless",
+      "title": "Faithless",
+      "year": "2024",
+      "company": "Grand Pictures",
+      "type": "Series",
+      "yt": "p2711_A2EGk",
+      "img": "58f69caa-3297-4b8e-aaaf-514c07ee6534/faithless.jpg",
+      "about": "A widowed Dublin-Egyptian dad raises three daughters, with his brother moving in to help."
+    },
+    {
+      "slug": "faithless-series-2",
+      "title": "Faithless, series 2",
+      "year": "2025",
+      "company": "Grand Pictures",
+      "type": "Series",
+      "yt": "nTaq-Yn6KkY",
+      "img": "4fb55d70-ce75-4c1e-9a55-519c68f06282/faithless+s2.jpg",
+      "about": "The family drama returns for a second series."
+    },
+    {
+      "slug": "dark-lies-the-island",
+      "title": "Dark Lies the Island",
+      "year": "2019",
+      "company": "Grand Pictures",
+      "type": "Film",
+      "yt": "0VLqkFu9YNU",
+      "img": "bfbf3d0f-183c-4d18-907d-a33e8f64bb90/dark.jpg",
+      "about": "A family feud plays out over one week in a small Irish town."
+    },
+    {
+      "slug": "the-sparrow",
+      "title": "The Sparrow",
+      "year": "2022",
+      "company": "Tiger Darling",
+      "type": "Film",
+      "yt": "rUR5YLV0emo",
+      "img": "8e87ee04-048f-4406-a392-245d0aad8d32/sparrow.jpg",
+      "about": "A wild teenager confronts her guilt over a deadly secret."
+    },
+    {
+      "slug": "deadly-cuts",
+      "title": "Deadly Cuts",
+      "year": "2021",
+      "company": "Myriad Pictures",
+      "type": "Film",
+      "yt": "RLZ_cE-vFQc",
+      "img": "b07ea070-8305-4677-94a6-08d4eb69cb53/DEADLY-CUTS-Teaser-Quad-November-2020.jpg",
+      "about": "Dublin hairdressers become vigilantes against gangsters and gentrifiers."
+    },
+    {
+      "slug": "girls-and-boys",
+      "title": "Girls and Boys",
+      "year": "2025",
+      "company": "Breakout Pictures",
+      "type": "Film",
+      "yt": "WqK_kT1Gkts",
+      "img": "dbf1d418-b0f7-4400-99b5-2aef5e8b9396/girls+and+boys.jpg",
+      "about": "A rugby player and an aspiring filmmaker meet at a Halloween party in Dublin."
+    }
+  ],
+  "team": [
+    {
+      "slug": "gareth",
+      "name": "Gareth Young",
+      "role": "Founder and co-CEO",
+      "dept": "Leadership",
+      "founder": true,
+      "img": "c56f57be-737b-42c8-b7d5-f3d32adc8101/gareth.png",
+      "bio": "Gareth has worked in film and television since 1988. He leads EGG's management team with Gary, with a focus on technical development and efficient workflows, keeping the company at the front of a fast-moving industry."
+    },
+    {
+      "slug": "gary",
+      "name": "Gary Shortall",
+      "role": "Founder and co-CEO",
+      "dept": "Leadership",
+      "founder": true,
+      "img": "2c40df35-b35d-49b5-b626-fb899ab34f0f/gary.png",
+      "bio": "Gary started out cutting band videos between two VHS decks, then joined a Dublin production company as a trainee assistant editor in 1990. He met Gareth while freelancing in Belfast, and after more than ten years working together they founded EGG in 2004. He edited in the early years, now oversees post on television and feature projects, and built EGG's sound department."
+    },
+    {
+      "slug": "aisling",
+      "name": "Aisling Gilsenan",
+      "role": "Chief Operating Officer",
+      "dept": "Leadership",
+      "img": "2ab24c55-91bc-44ad-afe4-40001bfc018b/IMG_8139.png"
+    },
+    {
+      "slug": "rory",
+      "name": "Rory Dungan",
+      "role": "Executive Producer and Director of Strategy",
+      "dept": "Leadership",
+      "img": "54d59d57-f542-403a-b843-c7131bdd8289/rory.png",
+      "email": "rory@egg.ie"
+    },
+    {
+      "slug": "irena",
+      "name": "Irena Williams",
+      "role": "Post Producer",
+      "dept": "Production",
+      "img": "8bd63e38-6ed1-4aa7-adbb-59291be2f5a4/IMG_8029.png"
+    },
+    {
+      "slug": "joy",
+      "name": "Joy Murphy",
+      "role": "Office Manager and Post Coordinator",
+      "dept": "Production",
+      "img": "c32f9371-17b1-4a9a-95aa-0c48a38e73f6/Joy.png"
+    },
+    {
+      "slug": "guy",
+      "name": "Guy Montgomery",
+      "role": "Head of Editing",
+      "dept": "Picture",
+      "img": "365c2ab1-40d7-4203-aa07-1de418785007/Guy.png"
+    },
+    {
+      "slug": "nik",
+      "name": "Nik Panteris",
+      "role": "Head of Picture and Colourist",
+      "dept": "Picture",
+      "img": "74bf4edb-8f96-48d4-b103-11f4bbf40993/nik.jpg",
+      "bio": "Greek-born colourist Nik graded through Greece's Weird Wave, with directors including Yorgos Lanthimos and Theodoros Angelopoulos. He came up through motion graphics, VFX and Avid DS online, and has graded for over twenty years on Baselight, Nucoda and DaVinci Resolve. He spent time in Mumbai moving a major studio from film labs to digital before joining EGG."
+    },
+    {
+      "slug": "alan",
+      "name": "Alan Sullivan",
+      "role": "Online Editor",
+      "dept": "Picture",
+      "img": "99c1acee-71d2-40a4-b036-b7b96a9beb80/alan.png"
+    },
+    {
+      "slug": "goran",
+      "name": "Goran Kvrgic",
+      "role": "Online Editor",
+      "dept": "Picture",
+      "img": "88b2ff4d-6a7c-42e9-acdd-0dbb1dc60900/goran.png"
+    },
+    {
+      "slug": "roberto",
+      "name": "Roberto Herrador",
+      "role": "Head of Sound",
+      "dept": "Sound",
+      "img": "c337126d-2661-4f88-a37c-c9e00131fb24/IMG_8094.png"
+    },
+    {
+      "slug": "eoinryan",
+      "name": "Eoin Ryan",
+      "role": "Re-recording Mixer and Sound Editor",
+      "dept": "Sound",
+      "img": "4f0552c0-5d5e-4189-b7e7-ceed78640abd/Eoin.png"
+    },
+    {
+      "slug": "drew",
+      "name": "Dhruba (Drew) Banerjee",
+      "role": "Managing Director, EGG VFX",
+      "dept": "VFX",
+      "img": "80f804bd-1f5d-4d8a-8537-345f9ecacf74/Drew+B%26W.jpg",
+      "email": "drew@egg.ie"
+    },
+    {
+      "slug": "siubhan",
+      "name": "Siubhan Smith",
+      "role": "Head of Production, EGG VFX",
+      "dept": "VFX",
+      "img": "eeea56bf-eadc-4f59-a536-adc66b95e050/Colour+Siubhan++headshot+.jpg"
+    },
+    {
+      "slug": "alex",
+      "name": "Alex Lombardi",
+      "role": "Head of 3D",
+      "dept": "VFX",
+      "img": "589ca829-f605-4c72-89b4-b62456e0c0dc/Alex+Colour.jpg"
+    },
+    {
+      "slug": "eoinmahon",
+      "name": "Eoin Mahon",
+      "role": "VFX Supervisor",
+      "dept": "VFX",
+      "img": "a291c74c-8ba7-44a6-aa84-cff222a5a06e/Eoin+Mahon+B%26W.jpg"
+    },
+    {
+      "slug": "marc",
+      "name": "Marc Buckley",
+      "role": "VFX Supervisor",
+      "dept": "VFX",
+      "img": "8cd9fc5b-6b4f-4b31-8ae1-fa967699925f/DSC04240.jpg"
+    }
+  ],
+  "services": {
+    "picture": {
+      "title": "Picture",
+      "headline": "A picture is worth a thousand words",
+      "intro": "From the first day of rushes to the final deliverable, our picture team looks after every frame. Colour is led by Nik Panteris, who gives each project a hand-finished grade that serves the story. Our online editors build every deliverable, check every credit and run quality control at each stage, and Guy Montgomery keeps the offline cutting rooms running.",
+      "leads": [
+        "nik",
+        "guy",
+        "alan",
+        "goran"
+      ],
+      "list": [
+        "Digital rushes and dailies",
+        "Data management",
+        "Assistant editors",
+        "Avid offline cutting rooms on EditShare",
+        "Grading suite with DaVinci Resolve",
+        "Two Avid online rooms",
+        "Quality control",
+        "Delivery for digital cinema, HDR and SDR"
+      ],
+      "reel": "grade",
+      "stills": [
+        "5928146d-acbe-42c7-ba02-c430f79f0a34/LiesWeTellGradeReelGrab.png",
+        "38634fb8-c7e6-4b69-ad10-2fe394244e83/She%27sMissingGradeReelGrab.png"
+      ],
+      "work": [
+        "lies-we-tell",
+        "shes-missing",
+        "faithless",
+        "borderline"
+      ]
+    },
+    "sound": {
+      "title": "Sound",
+      "headline": "Sound is the secret weapon in creative storytelling",
+      "intro": "EGG Sound opened in 2011 and is now at the heart of the company, with a long back catalogue of drama, features and animation. Our designers and mixers pair creative instinct with technical depth to build cinematic soundtracks, led by Head of Sound Roberto Herrador and Sound Supervisor Eoin Ryan.",
+      "leads": [
+        "roberto",
+        "eoinryan"
+      ],
+      "list": [
+        "ADR recording",
+        "Voice recording",
+        "Foley recording and editing",
+        "Full sound editorial team",
+        "Two studios with JBL Cinema Array",
+        "Mixing in Dolby Atmos 7.1.4"
+      ],
+      "reel": "",
+      "stills": [],
+      "work": [
+        "faithless-series-2",
+        "dark-lies-the-island",
+        "nova-jones",
+        "deadly-cuts"
+      ]
+    },
+    "vfx": {
+      "title": "VFX",
+      "headline": "From greenscreen to whole new worlds",
+      "intro": "EGG VFX in Dún Laoghaire is a 70-seat 2D and 3D studio. The team has worked on hundreds of film and television projects, from superhero features and de-ageing to photo-real environments. We can join at script stage with a full breakdown, bid and production plan, then carry the work through to final comp.",
+      "leads": [
+        "drew",
+        "siubhan",
+        "alex",
+        "eoinmahon",
+        "marc"
+      ],
+      "list": [
+        "Full script breakdown",
+        "VFX bidding and production",
+        "CG effects and environments",
+        "2D particles and magic effects",
+        "Greenscreen",
+        "De-ageing and beauty work",
+        "2D and 2.5D set extension",
+        "Screen replacement",
+        "Roto, paint and clean-up"
+      ],
+      "reel": "",
+      "stills": [
+        "16159c87-847c-4691-85f2-7e94b0e8d9ad/Don%27tGoGradeReelGrab.png",
+        "b31ee702-4e5b-4d2b-8753-0185c391d088/1.1.3_1.1.3.jpg"
+      ],
+      "work": [
+        "good-omens",
+        "doctor-who",
+        "the-woman-king",
+        "bad-sisters"
+      ]
+    }
+  },
+  "tax": {
+    "routes": [
+      {
+        "name": "VFX uplift",
+        "rate": "40%",
+        "for": "Feature films, TV drama and creative documentaries with at least €1m of eligible Irish VFX spend",
+        "terms": "40% on eligible Irish spend up to €10m, 32% above that. No Irish principal photography needed.",
+        "status": "Awaiting EU State aid approval and a commencement order, expected in 2026"
+      },
+      {
+        "name": "Scéal uplift",
+        "rate": "40%",
+        "for": "Feature films with a total budget under €20m",
+        "terms": "At least €125,000 eligible Irish spend, one qualifying Irish or EEA key creative, and a theatrical release in Ireland of at least five days.",
+        "status": "In operation since May 2025"
+      },
+      {
+        "name": "Standard Section 481",
+        "rate": "32%",
+        "for": "Scripted TV, features, animation and creative documentaries",
+        "terms": "Up to €125m per project. At least €125,000 eligible Irish spend and €250,000 total cost. Up to 90% can be drawn down before completion.",
+        "status": "In operation since 1997"
+      },
+      {
+        "name": "Unscripted production credit",
+        "rate": "20%",
+        "for": "Qualifying unscripted television",
+        "terms": "Up to €15m per production, with the same minimum spend. Claims can be made during production.",
+        "status": "January 2026 to December 2028"
+      }
+    ],
+    "why": [
+      [
+        "True net rates",
+        "The credit is a direct corporation tax credit, so the rate you see is the rate you receive."
+      ],
+      [
+        "Fast repayment",
+        "Typically two to four months after delivery."
+      ],
+      [
+        "No goods and services split",
+        "Eligible Irish spend counts without separating goods from services."
+      ],
+      [
+        "No filming required",
+        "Post-only and VFX-only projects can qualify without shooting in Ireland."
+      ],
+      [
+        "90% advance draw-down",
+        "Most of the credit can be drawn down before the project completes."
+      ],
+      [
+        "EU member, English-speaking",
+        "With a 12.5% corporation tax rate."
+      ]
+    ],
+    "links": [
+      [
+        "Screen Ireland: Section 481",
+        "https://www.screenireland.ie/filming/section-481-1"
+      ],
+      [
+        "Screen Ireland: VFX",
+        "https://www.screenireland.ie/filming/vfx"
+      ],
+      [
+        "Screen Ireland: international co-production",
+        "https://www.screenireland.ie/filming/international-co-production"
+      ],
+      [
+        "Revenue: Section 481 guidance (PDF)",
+        "https://www.revenue.ie/en/tax-professionals/tdm/income-tax-capital-gains-tax-corporation-tax/part-15/15-02-04.pdf"
+      ]
+    ]
+  },
+  "posts": [
+    {
+      "slug": "how-to-divorce-during-the-war-best-baltic-film-tallinn",
+      "date": "2026-11-23",
+      "title": "How to Divorce During the War wins Best Baltic Feature Film at Tallinn Black Nights",
+      "img": "https://images.squarespace-cdn.com/content/v1/6841cb58327ce72449e576a3/265625b3-48fd-426f-ab63-cd060106e989/ddw+2.jpg?format=1500w",
+      "body": [
+        "Andrius Blaževičius's How to Divorce During the War, which had its picture post-production at EGG in Dublin, has won Best Baltic Feature Film at the 30th Tallinn Black Nights Film Festival. The director shares the €5,000 prize with producer Marija Razgutė.",
+        "The film follows an executive whose request for a divorce lands on the eve of Russia's full-scale invasion of Ukraine. It premiered at Sundance, where Blaževičius won Best Director, and it is Lithuania's entry for the Best International Feature Oscar."
+      ]
+    },
+    {
+      "slug": "one-sweet-hour-best-cinematography-tallinn",
+      "date": "2026-11-23",
+      "title": "Owen McPolin wins Best Cinematography for One Sweet Hour at Tallinn Black Nights",
+      "img": "https://static1.squarespace.com/static/6841cb58327ce72449e576a3/t/6afc3c8ddfec7006c31f730e/1794915469484/one-sweet-hour-poff30-social.jpg?format=1500w",
+      "body": [
+        "Cinematographer Owen McPolin has won Best Cinematography at the Tallinn Black Nights Film Festival for One Sweet Hour. EGG handled all post-production and VFX on the film."
+      ]
+    },
+    {
+      "slug": "skintown-cork-best-new-irish-feature",
+      "date": "2026-11-23",
+      "title": "Skintown wins Best New Irish Feature at the Cork International Film Festival",
+      "img": "",
+      "body": [
+        "Skintown, which EGG handled for post-production and VFX, has won Best New Irish Feature at the 71st Cork International Film Festival. It is the film's third major prize in three months, after wins at Edinburgh and Dinard.",
+        "Directed by Kieron J. Walsh, Skintown is set in Enniskillen in 1994 and follows two friends who discover rave culture during the Troubles. It reaches Irish cinemas in early 2027."
+      ]
+    },
+    {
+      "slug": "one-sweet-hour-tallinn-black-nights-premiere",
+      "date": "2026-11-17",
+      "title": "One Sweet Hour premieres in competition at the Tallinn Black Nights Film Festival",
+      "img": "https://static1.squarespace.com/static/6841cb58327ce72449e576a3/t/6afc3c8ddfec7006c31f730e/1794915469484/one-sweet-hour-poff30-social.jpg?format=1500w",
+      "body": [
+        "One Sweet Hour had its world premiere on 16 November in the Official Competition of the 30th Tallinn Black Nights Film Festival. Directed by Declan Recks from a screenplay by Eugene O'Brien and produced by Samson Films, it follows two estranged brothers, an Elvis impersonator living on a canal boat and a monk under a vow of silence, as they cross the Irish midlands after their father's death.",
+        "The film features one of the final performances of the late Gary Lydon. EGG handled all post-production: picture editing, sound and colour."
+      ]
+    },
+    {
+      "slug": "skintown-wins-edinburgh-film-festival",
+      "date": "2026-08-20",
+      "title": "Skintown wins top prize at the Edinburgh International Film Festival",
+      "img": "",
+      "body": [
+        "Skintown has won the Sean Connery Prize at the Edinburgh International Film Festival. EGG provided post-production and VFX on the film."
+      ]
+    },
+    {
+      "slug": "ireland-40-percent-vfx-uplift-qualify",
+      "date": "2026-07-30",
+      "title": "What your production needs to qualify for Ireland's 40% VFX uplift",
+      "img": "",
+      "body": [
+        "A guide for producers to the three application routes, the two new schedules, the skills development requirements and the timing of a claim under Ireland's 40% VFX uplift."
+      ]
+    },
+    {
+      "slug": "ireland-40-percent-vfx-tax-credit-for-producers",
+      "date": "2026-07-21",
+      "title": "What Ireland's 40% VFX tax incentive means for your production",
+      "img": "",
+      "body": [
+        "How the uplift works in practice: the €1m trigger, the €10m threshold, worked examples, a comparison with the UK and the qualifying VFX categories."
+      ]
+    },
+    {
+      "slug": "ireland-40-percent-vfx-tax-credit",
+      "date": "2026-07-20",
+      "title": "Ireland introduces enhanced 40% tax credit for visual effects",
+      "img": "",
+      "body": [
+        "The Section 481 rate rises from 32% to 40% once a production's Irish VFX spend reaches €1m. The higher rate applies to all eligible Irish spend, and principal photography does not need to take place in Ireland."
+      ]
+    }
+  ],
+  "legal": {
+    "updated": "30 November 2026",
+    "controller": "Egg Post Production Limited",
+    "entities": [
+      {
+        "name": "Egg Post Production Limited",
+        "number": "383119",
+        "office": "35 Fitzwilliam Street Upper, Dublin 2, D02 FW67"
+      },
+      {
+        "name": "Egg VFX Limited",
+        "number": "561576",
+        "office": "35 Fitzwilliam Street Upper, Dublin 2, D02 FW67"
+      }
+    ],
+    "enquiry_retention": "two years after our last contact with you",
+    "consent_days": 182
+  },
+  "clients": [
+    {
+      "name": "Netflix",
+      "logo": "netflix",
+      "hover": "#E50914"
+    },
+    {
+      "name": "Amazon"
+    },
+    {
+      "name": "Apple TV+",
+      "logo": "appletv"
+    },
+    {
+      "name": "BBC"
+    },
+    {
+      "name": "Disney+"
+    },
+    {
+      "name": "Warner Bros"
+    },
+    {
+      "name": "Sony",
+      "logo": "sony"
+    },
+    {
+      "name": "Lionsgate"
+    },
+    {
+      "name": "TriStar Pictures"
+    },
+    {
+      "name": "AMC Studios"
+    }
+  ],
+  "testimonials_heading": "What our collaborators say",
+  "testimonials": [
+    {
+      "quote": "We chose Egg for our recent post of the international drama series BORDERLINE, not only was this a great choice…",
+      "name": "Larry Bass",
+      "role": "Producer"
+    },
+    {
+      "quote": "EGG are one of the finest Post Production houses I have worked with. Nothing is ever a problem with their…",
+      "name": "Robert Quinn",
+      "role": "Director"
+    },
+    {
+      "quote": "I’ve been working with EGG since they first opened their doors over 20 years ago. Whether it’s a Feature Film or…",
+      "name": "Declan Recks",
+      "role": "Director"
+    },
+    {
+      "quote": "I love working in Egg. Not only are they all extremely creative, talented, professional at all times but they are…",
+      "name": "Ruth Carter",
+      "role": "Producer"
+    },
+    {
+      "quote": "Egg's talent, passion and unrivaled creative vision has made them an essential element in any project I'm involved with.",
+      "name": "Mick Walsh",
+      "role": "Producer"
+    },
+    {
+      "quote": "Gareth, Gary and their crew take a lot of the pain out of the technical aspects of post-production, VFX and animation…",
+      "name": "Michael Garland",
+      "role": "Grand Pictures"
+    },
+    {
+      "quote": "Gary and Gareth have created a unique company with a terrific attitude. The support and enthusiasm of the creative…",
+      "name": "Joanne McGrath",
+      "role": "Freelance Producer & Director"
+    },
+    {
+      "quote": "Every step of the way EGG were with us to help us achieve a film that would stand-out in the marketplace.",
+      "name": "Anne Marie Naughton",
+      "role": "Park Films"
+    },
+    {
+      "quote": "We have worked with Egg Post Production on many film projects over the years, on picture and sound post, and VFX…",
+      "name": "Jacqueline Kerrin & Dominic Wright",
+      "role": "Ripple World Pictures"
+    },
+    {
+      "quote": "Working with the team at EGG has always been a pleasure. They have a team of hard-working, dedicated, and…",
+      "name": "Richard Bolger",
+      "role": "Producer"
+    }
+  ],
+  "contact_test": {
+    "to": "gareth@egg.ie",
+    "service": "https://formsubmit.co/ajax/"
+  }
+}
